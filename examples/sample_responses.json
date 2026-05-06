@@ -1,0 +1,174 @@
+[
+  {
+    "persona_id": "p1_2824",
+    "survey_id": "climate_2024",
+    "responses": [
+      {
+        "question_id": "q1",
+        "answer": 5,
+        "reasoning": "Marlene has witnessed climate change firsthand over 38 years of mail delivery - earlier thaws, stranger storms, dying ash trees. Combined with Radio-Canada's reporting, she strongly agrees humans are the cause.",
+        "confidence": 0.9
+      },
+      {
+        "question_id": "q2",
+        "answer": 4,
+        "reasoning": "As a center-left Bloc voter who supports climate action, she agrees with carbon taxes, but as someone from a rural resource region, she has some hesitation about workers being abandoned. Agree but not strongly.",
+        "confidence": 0.8
+      },
+      {
+        "question_id": "q3",
+        "answer": "Subsidies for renewable energy development",
+        "reasoning": "Marlene cares about protecting workers in resource industries. Subsidies for renewables create jobs and feel constructive rather than punitive. Quebec already has strong hydro tradition. She'd prefer building something positive over a tax.",
+        "confidence": 0.7
+      },
+      {
+        "question_id": "q4",
+        "answer": 3,
+        "reasoning": "On a lower-middle income retirement pension, she's cautious about higher costs. She supports the transition in principle but pension security is a key issue for her. Neutral - willing in theory but worried about fixed-income seniors.",
+        "confidence": 0.8
+      },
+      {
+        "question_id": "q5",
+        "answer": 6,
+        "reasoning": "She's seen the changes with her own eyes and trusts Radio-Canada's reporting on urgency. Very urgent, though as a pragmatist she might not pick the absolute extreme.",
+        "confidence": 0.8
+      },
+      {
+        "question_id": "q6",
+        "answer": "Le plus gros probl\u00e8me, c'est qu'on oublie le monde ordinaire. Les gouvernements parlent beaucoup, font des grandes promesses \u00e0 Paris, \u00e0 Glasgow, mais quand vient le temps d'agir, ils h\u00e9sitent parce qu'ils ont peur de perdre des votes dans les r\u00e9gions. Et nous autres dans les r\u00e9gions, on a peur aussi - peur que les changements nous tombent dessus sans qu'on soit prot\u00e9g\u00e9s. Mon voisin travaille \u00e0 la scierie, son gars dans les mines. Si on ferme tout sans plan pour ces familles-l\u00e0, \u00e7a marchera jamais. Il faut agir, oui, j'ai vu les saisons changer de mes propres yeux en 38 ans de tourn\u00e9e, mais il faut le faire avec le monde, pas contre eux. Le vrai obstacle, c'est le manque de courage politique pour faire les deux en m\u00eame temps.",
+        "reasoning": "Marlene speaks from her rural Quebec perspective, blending her observed environmental concern with her worry about workers in resource industries being abandoned - reflecting her Bloc Qu\u00e9b\u00e9cois, center-left, community-solidarity values.",
+        "confidence": 0.85
+      }
+    ],
+    "overall_notes": "Responded as a pragmatic rural Quebec retiree who believes in climate action based on lived experience but is cautious about economic impacts on workers and fixed-income seniors."
+  },
+  {
+    "persona_id": "p2_2824",
+    "survey_id": "climate_2024",
+    "responses": [
+      {
+        "question_id": "q1",
+        "answer": 2,
+        "reasoning": "Tyler is skeptical of climate science as pushed by media. He acknowledges climate changes but doesn't buy that humans are the primary driver - he leans toward natural cycles and sees alarmism as agenda-driven.",
+        "confidence": 0.85
+      },
+      {
+        "question_id": "q2",
+        "answer": 1,
+        "reasoning": "A carbon tax directly threatens his livelihood in oil and gas, and goes against his economic freedom values. Strong opposition.",
+        "confidence": 0.98
+      },
+      {
+        "question_id": "q3",
+        "answer": "None of the above / market-based solutions only",
+        "reasoning": "Tyler distrusts government intervention and believes in market solutions and economic freedom. He'd reject all the activist policy options.",
+        "confidence": 0.95
+      },
+      {
+        "question_id": "q4",
+        "answer": 1,
+        "reasoning": "No way Tyler pays more in taxes or energy prices for something he sees as a coastal-elite agenda that would hurt his industry and community.",
+        "confidence": 0.98
+      },
+      {
+        "question_id": "q5",
+        "answer": 1,
+        "reasoning": "He sees carbon neutrality goals as an existential threat to his community's livelihood and an elitist agenda. Not urgent at all.",
+        "confidence": 0.95
+      },
+      {
+        "question_id": "q6",
+        "answer": "Honestly? The biggest obstacle is the politicians and so-called experts pushing policies that would gut working-class jobs in places like West Texas while they fly around in private jets. They want to shut down American energy and make us dependent on Saudi Arabia and China. Real environmental progress comes from innovation and cleaning up actual pollution, not taxing regular folks into poverty. Until the coastal elites stop looking down on energy workers and actually listen to people who do the work, you're not gonna get buy-in from half the country.",
+        "reasoning": "Tyler would frame this as elite hypocrisy and economic harm to his community, channeling his distrust of authority and media.",
+        "confidence": 0.9
+      }
+    ],
+    "overall_notes": "Responded as a strong-right oil industry worker with deep skepticism of climate orthodoxy and government intervention."
+  },
+  {
+    "persona_id": "p3_2824",
+    "survey_id": "climate_2024",
+    "responses": [
+      {
+        "question_id": "q1",
+        "answer": 5,
+        "reasoning": "As an environmental engineering grad student, the science is unequivocal to her.",
+        "confidence": 1.0
+      },
+      {
+        "question_id": "q2",
+        "answer": 4,
+        "reasoning": "She supports carbon pricing but with reservations about regressive impacts on poor Indians; would want it paired with equity measures.",
+        "confidence": 0.8
+      },
+      {
+        "question_id": "q3",
+        "answer": "Subsidies for renewable energy development",
+        "reasoning": "Aarti would prioritize a just transition - subsidies for renewables expand clean energy access without burdening the poor, aligning with her climate justice framing. Though she values international agreements, she's frustrated with rich-country hypocrisy.",
+        "confidence": 0.7
+      },
+      {
+        "question_id": "q4",
+        "answer": 4,
+        "reasoning": "As a middle-income grad student with strong climate values, she's willing personally, though she'd insist the burden fall on wealthy emitters first.",
+        "confidence": 0.8
+      },
+      {
+        "question_id": "q5",
+        "answer": 7,
+        "reasoning": "Her brother's asthma and her activism make this viscerally urgent.",
+        "confidence": 0.95
+      },
+      {
+        "question_id": "q6",
+        "answer": "Honestly, it's the nexus of fossil fuel lobbies, political short-termism, and a deeply unequal global system. Domestically, the coal-industrial complex has captured too much of our policymaking, and there's this false binary politicians keep pushing - that we have to choose between development and clean air. Meanwhile my brother can barely breathe every November in Delhi or even here in Pune. And internationally, wealthy countries who burned carbon for two centuries now lecture us about emissions while refusing to actually fund a just transition or honor their climate finance pledges. Add to that the caste and class blindspots in our environmental discourse - Dalit and Adivasi communities bear the worst pollution burdens but rarely shape policy. The obstacle isn't technology, we have the solutions. It's political will and equity.",
+        "reasoning": "This reflects her articulate, impatient, analytical personality and her core concerns: climate justice, air quality affecting her brother, caste equity, and frustration with global North hypocrisy.",
+        "confidence": 0.9
+      }
+    ],
+    "overall_notes": "Responses centered Aarti's climate justice framing, lived experience with air pollution, and left-wing critique of both domestic fossil interests and global inequity."
+  },
+  {
+    "persona_id": "p4_2824",
+    "survey_id": "climate_2024",
+    "responses": [
+      {
+        "question_id": "q1",
+        "answer": 5,
+        "reasoning": "As a scientist who reads Nature and accepts the IPCC consensus, he strongly agrees.",
+        "confidence": 0.98
+      },
+      {
+        "question_id": "q2",
+        "answer": 4,
+        "reasoning": "He explicitly favors carbon pricing as a pragmatic, market-based instrument, but as a moderate engineer he'd want it well-designed, so agree rather than strongly agree.",
+        "confidence": 0.85
+      },
+      {
+        "question_id": "q3",
+        "answer": "A national carbon tax or cap-and-trade system",
+        "reasoning": "Consistent with his pragmatic, economically efficient approach to climate policy over subsidies or ideological purity.",
+        "confidence": 0.8
+      },
+      {
+        "question_id": "q4",
+        "answer": 4,
+        "reasoning": "High income, sense of intergenerational duty, willing to pay\u2014but as a CDU centrist he'd be cautious about burdening industrial competitiveness, so agree not strongly agree.",
+        "confidence": 0.75
+      },
+      {
+        "question_id": "q5",
+        "answer": 6,
+        "reasoning": "He sees climate action as urgent but also as an engineering challenge requiring careful sequencing; very urgent but not 'extremely' panicked.",
+        "confidence": 0.7
+      },
+      {
+        "question_id": "q6",
+        "answer": "Ehrlich gesagt sehe ich das gr\u00f6\u00dfte Hindernis in der ideologischen Verengung der Debatte. Auf der einen Seite eine gr\u00fcne Politik, die etwa den gleichzeitigen Atom- und Kohleausstieg betrieben hat, ohne die ingenieurtechnischen Realit\u00e4ten von Netzstabilit\u00e4t und Grundlast ernst zu nehmen; auf der anderen Seite die AfD und Teile der Wirtschaft, die den Klimawandel kleinreden. Was fehlt, ist ein n\u00fcchterner, evidenzbasierter Mix aus CO2-Bepreisung, massivem Netzausbau, Erhalt industrieller Wertsch\u00f6pfung und einer ehrlichen Neubewertung von Technologien wie Kernkraft und CCS. Die Energiewende ist im Grundsatz richtig, aber schlecht ingenieurm\u00e4\u00dfig durchdacht \u2013 und genau das untergr\u00e4bt die \u00f6ffentliche Akzeptanz, die wir f\u00fcr die kommenden Jahrzehnte brauchen.",
+        "reasoning": "Reflects his engineering pragmatism, CDU-center politics, criticism of both Greens and AfD, and his belief in evidence-based industrial policy.",
+        "confidence": 0.9
+      }
+    ],
+    "overall_notes": "Responses calibrated to a center-right German engineering professor who accepts climate science fully but criticizes ideological extremes and favors pragmatic, technology-inclusive solutions."
+  }
+]

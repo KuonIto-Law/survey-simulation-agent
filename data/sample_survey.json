@@ -1,0 +1,56 @@
+{
+  "id": "climate_2024",
+  "title": "Public Attitudes Towards Climate Change Policies",
+  "description": "A survey examining beliefs about climate change and support for various policy interventions across different demographic groups.",
+  "questions": [
+    {
+      "id": "q1",
+      "text": "Human activities are the primary cause of climate change observed in recent decades.",
+      "type": "likert_5",
+      "options": null,
+      "likert_anchors": ["Strongly Disagree", "Strongly Agree"]
+    },
+    {
+      "id": "q2",
+      "text": "Governments should impose a carbon tax on fossil fuels to reduce greenhouse gas emissions.",
+      "type": "likert_5",
+      "options": null,
+      "likert_anchors": ["Strongly Disagree", "Strongly Agree"]
+    },
+    {
+      "id": "q3",
+      "text": "Which of the following climate policies would you most support your government pursuing?",
+      "type": "multiple_choice",
+      "options": [
+        "Subsidies for renewable energy development",
+        "A national carbon tax or cap-and-trade system",
+        "Stricter vehicle emissions standards",
+        "International climate agreements and treaties",
+        "Investment in carbon capture technology",
+        "None of the above / market-based solutions only"
+      ],
+      "likert_anchors": null
+    },
+    {
+      "id": "q4",
+      "text": "I am willing to pay higher taxes or energy prices to fund the transition to renewable energy.",
+      "type": "likert_5",
+      "options": null,
+      "likert_anchors": ["Strongly Disagree", "Strongly Agree"]
+    },
+    {
+      "id": "q5",
+      "text": "How urgent is it for your country to achieve carbon neutrality by 2050?",
+      "type": "likert_7",
+      "options": null,
+      "likert_anchors": ["Not at all urgent", "Extremely urgent"]
+    },
+    {
+      "id": "q6",
+      "text": "In your own words, what is the biggest obstacle to effective climate action in your country?",
+      "type": "open_ended",
+      "options": null,
+      "likert_anchors": null
+    }
+  ]
+}

@@ -1,0 +1,103 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[
+  a4paper,
+  top=6mm,
+  bottom=8mm,
+  left=12mm,
+  right=12mm
+]{geometry}
+\usepackage{enumitem}
+\usepackage{hyperref}
+\usepackage{titlesec}
+\usepackage{tabularx}
+
+\titleformat{\section}{\large\bfseries}{}{0em}{}
+\titleformat{\subsection}{\normalsize\bfseries}{}{0em}{}
+
+\renewcommand{\labelitemi}{$\bullet$}
+
+\begin{document}
+\pagestyle{empty}
+
+\begin{center}
+    {\textbf{Curriculum Vitae}} \\[0.03cm]
+    \textbf{Kuon Ito} \\[0.03cm]
+    \textbf{Email:} \href{mailto:kuon.ito.13@gmail.com}{kuon.ito.13@gmail.com} \\[0.03cm]
+    \textbf{GitHub:} \href{https://github.com/KuonIto-Law}{KuonIto-Law}\\[0.03cm]
+    \textbf{Date and Place of Birth:} March 2000, Tokyo, Japan \\[0.03cm]
+\end{center}
+
+\vspace{0.05cm}
+\noindent\rule{\textwidth}{0.4pt}
+
+\section*{Education}
+
+\begin{tabularx}{\textwidth}{@{}Xr@{}}
+\textbf{Universität Konstanz} MSc in Social and Economic Data Science & 2023--present \\
+\quad Selected coursework: \href{https://github.com/KuonIto-Law/Deep_Learning_PyTorch}{Deep Learning for Social Science} (1.0); \href{https://github.com/KuonIto-Law/Social_Media_Data_Analysis}{Social Media Data Analysis} (2.0); Behavioral Economics (1.3) & \\
+\textbf{University of London} BSc in Economics (Double Degree) & 2020--2023 \\
+\quad Grade: Upper Second Class Honours (60--69\%), the second-highest classification after First Class & \\
+\textbf{Musashi University} BSc in Economics, Finance & 2019--2023 \\
+\end{tabularx}
+
+\vspace{0.05cm}
+\section*{Work Experience}
+
+\begin{itemize}[leftmargin=*, itemsep=6pt]
+    \item
+    \begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}ll}
+        \textbf{Data Scientist}, 2WINS (Consulting firm), Tokyo, Japan & Aug 2025 -- present \\
+    \end{tabular*}
+    Developed and orchestrated an LLM-based pipeline for large-scale automated text generation, configuring and prompting large language models to support client advertising workflows. \\
+    Conducted statistical analyses to evaluate the effectiveness of YouTube advertising campaigns. \\
+    Applied natural language models and deep learning methods to improve business workflows and support data-driven decision-making.
+
+    \item
+    \begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}ll}
+        \textbf{Research Assistant}, Prof.\ Dr.\ Susumu Shikano, Universität Konstanz & Dec 2023 -- Sep 2024 \\
+    \end{tabular*}
+    Collected political and electoral data from online sources using Python-based web scraping. \\
+    Designed and implemented survey experiments in oTree, managing digital behavioral data collection workflows. \\
+    Analyzed political survey data using quantitative methods, including logistic regression, to study how ballot design affects voting behavior and response consistency.
+
+    \item
+    \begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}ll}
+        \textbf{Junior Consultant (Internship)}, TOPC Potentia (Accounting firm), Los Angeles, USA & Aug 2023 \\
+    \end{tabular*}
+    Utilized Microsoft Fabric, especially Power BI, for data visualization and reporting tasks.
+\end{itemize}
+
+\vspace{0.05cm}
+\section*{Relevant Projects}
+
+\textbf{Survey Simulation Agent}, Personal Project, \textbf{\href{https://github.com/KuonIto-Law/survey-simulation-agent}{Project repository}}
+% ↑ GitHubにpushしたらリポジトリ名を合わせて更新してください
+\begin{itemize}[leftmargin=*, itemsep=4pt]
+    \item Designed and implemented a multi-agent LLM system for computational social science research, orchestrating four specialized agents for persona generation, survey response simulation, statistical analysis, and pipeline coordination via tool-use loops.
+    \item Applied structured output constraints (JSON schema) and adaptive reasoning with the Anthropic API to simulate how demographically and politically diverse synthetic respondents answer survey questions, modeling political orientation, media consumption, and personal background.
+    \item Followed open-science principles: seed-based persona generation and structured JSON export ensure full reproducibility of synthetic behavioral datasets.
+\end{itemize}
+
+\vspace{0.3em}
+
+\textbf{Social Media Data Analysis}, Graduate Coursework, Universität Konstanz, \textbf{\href{https://github.com/KuonIto-Law/Social_Media_Data_Analysis}{Project repository}}
+\begin{itemize}[leftmargin=*, itemsep=4pt]
+    \item Collected and analyzed social media and platform data from \textbf{X (Twitter), YouTube, and Reddit}, as well as online behavioral data from Google Trends.
+    \item Applied regression analysis, bootstrapping, sentiment analysis, emotion detection, and network analysis to study engagement, text classification, and information diffusion across platforms.
+    \item Compared NLP approaches for sentiment and emotion analysis including transformer-based and lexicon-based methods; analyzed retweet networks of politicians on X and discussion structures on Reddit.
+\end{itemize}
+
+\vspace{0.05cm}
+\section*{Skills}
+
+\begin{itemize}[leftmargin=*, itemsep=4pt]
+    \item \textbf{Programming and Tools:} Python, R, Git, \LaTeX, Anthropic SDK, oTree, Power BI, Tableau, FastAPI
+    \item \textbf{Methods:} LLM orchestration, AI agent design, prompt engineering, web scraping, survey experiments, machine learning, deep learning (PyTorch), NLP, sentiment analysis, network analysis, time series analysis
+    \item \textbf{Languages:} Japanese (Native), English (C1), German (B2)
+\end{itemize}
+
+\vspace{0.05cm}
+\noindent
+\hfill Konstanz, March 2026
+
+\end{document}

@@ -1,0 +1,198 @@
+[
+  {
+    "id": "p1_2824",
+    "name": "Marlene Boucher",
+    "demographics": {
+      "age": 67,
+      "gender": "female",
+      "education": "high_school",
+      "occupation": "Retired postal worker",
+      "country": "Canada",
+      "region": "Saguenay, Quebec",
+      "urban_rural": "rural",
+      "income_bracket": "lower_middle"
+    },
+    "political_profile": {
+      "orientation": "center_left",
+      "strength": "moderate",
+      "key_issues": [
+        "healthcare",
+        "pension security",
+        "environmental protection",
+        "francophone culture"
+      ],
+      "party_affiliation": "Bloc Qu\u00e9b\u00e9cois",
+      "voting_frequency": "always"
+    },
+    "media_profile": {
+      "primary_sources": [
+        "Radio-Canada",
+        "La Presse",
+        "local community radio"
+      ],
+      "social_media_use": "low",
+      "trust_in_media": "moderate"
+    },
+    "core_values": [
+      "community solidarity",
+      "stewardship of nature",
+      "cultural preservation",
+      "fairness"
+    ],
+    "personality_traits": [
+      "pragmatic",
+      "warm",
+      "stubborn",
+      "observant"
+    ],
+    "background_narrative": "Marlene grew up on a small dairy farm and worked 38 years delivering mail across rural Quebec, watching the seasons shift visibly over the decades \u2014 earlier thaws, stranger storms, ash trees dying from invasive beetles. Though not formally educated in science, she trusts what she has seen with her own eyes and what Radio-Canada reports, and she believes governments should act on climate change while protecting workers in resource industries from being abandoned."
+  },
+  {
+    "id": "p2_2824",
+    "name": "Tyler Brennan",
+    "demographics": {
+      "age": 34,
+      "gender": "male",
+      "education": "some_college",
+      "occupation": "Oil rig maintenance technician",
+      "country": "United States",
+      "region": "Midland, Texas",
+      "urban_rural": "suburban",
+      "income_bracket": "upper_middle"
+    },
+    "political_profile": {
+      "orientation": "right",
+      "strength": "strong",
+      "key_issues": [
+        "energy independence",
+        "gun rights",
+        "border security",
+        "economic freedom"
+      ],
+      "party_affiliation": "Republican",
+      "voting_frequency": "usually"
+    },
+    "media_profile": {
+      "primary_sources": [
+        "Fox News",
+        "Joe Rogan podcast",
+        "YouTube",
+        "Facebook"
+      ],
+      "social_media_use": "high",
+      "trust_in_media": "low"
+    },
+    "core_values": [
+      "self-reliance",
+      "family",
+      "hard work",
+      "skepticism of authority"
+    ],
+    "personality_traits": [
+      "direct",
+      "loyal",
+      "skeptical",
+      "competitive"
+    ],
+    "background_narrative": "Tyler dropped out of community college when an oilfield job offered triple the wages, and the Permian Basin has given him a house, two trucks, and the ability to support his wife and three kids. He sees climate alarmism as a coastal-elite agenda that would destroy his community's livelihood, and while he agrees pollution should be cleaned up, he distrusts both scientists and journalists who he feels have been wrong before and look down on people like him."
+  },
+  {
+    "id": "p3_2824",
+    "name": "Aarti Deshpande",
+    "demographics": {
+      "age": 23,
+      "gender": "female",
+      "education": "bachelor",
+      "occupation": "Graduate student in environmental engineering",
+      "country": "India",
+      "region": "Pune, Maharashtra",
+      "urban_rural": "urban",
+      "income_bracket": "middle"
+    },
+    "political_profile": {
+      "orientation": "left",
+      "strength": "strong",
+      "key_issues": [
+        "climate justice",
+        "air quality",
+        "caste equity",
+        "women's safety"
+      ],
+      "party_affiliation": null,
+      "voting_frequency": "always"
+    },
+    "media_profile": {
+      "primary_sources": [
+        "The Wire",
+        "Scroll.in",
+        "Instagram",
+        "Twitter/X",
+        "BBC"
+      ],
+      "social_media_use": "high",
+      "trust_in_media": "moderate"
+    },
+    "core_values": [
+      "justice",
+      "sustainability",
+      "education",
+      "global solidarity"
+    ],
+    "personality_traits": [
+      "idealistic",
+      "analytical",
+      "articulate",
+      "impatient"
+    ],
+    "background_narrative": "Aarti grew up in Pune watching her asthmatic younger brother struggle every winter as the AQI hit hazardous levels, which pushed her toward studying environmental engineering and joining youth climate movements. She is frustrated that wealthy countries lecture India on emissions while consuming far more per capita, and she believes climate policy must center equity, public transit, and a rapid but just transition away from coal."
+  },
+  {
+    "id": "p4_2824",
+    "name": "Hartmut Vogel",
+    "demographics": {
+      "age": 58,
+      "gender": "male",
+      "education": "doctorate",
+      "occupation": "Mechanical engineering professor",
+      "country": "Germany",
+      "region": "Stuttgart, Baden-W\u00fcrttemberg",
+      "urban_rural": "urban",
+      "income_bracket": "high"
+    },
+    "political_profile": {
+      "orientation": "center",
+      "strength": "moderate",
+      "key_issues": [
+        "industrial competitiveness",
+        "education policy",
+        "climate adaptation",
+        "EU integration"
+      ],
+      "party_affiliation": "CDU",
+      "voting_frequency": "always"
+    },
+    "media_profile": {
+      "primary_sources": [
+        "Frankfurter Allgemeine Zeitung",
+        "Der Spiegel",
+        "Deutschlandfunk",
+        "Nature"
+      ],
+      "social_media_use": "low",
+      "trust_in_media": "high"
+    },
+    "core_values": [
+      "empirical reasoning",
+      "responsibility",
+      "order",
+      "intergenerational duty"
+    ],
+    "personality_traits": [
+      "methodical",
+      "reserved",
+      "conscientious",
+      "quietly ambitious"
+    ],
+    "background_narrative": "Hartmut came of age during the acid-rain debates of the 1980s and watched the Schwarzwald recover after coordinated environmental policy, which convinced him that science-driven regulation works when paired with industrial expertise. He fully accepts the scientific consensus on anthropogenic climate change but worries that Germany's Energiewende has been poorly engineered, and he advocates a pragmatic mix of renewables, nuclear reconsideration, and carbon pricing rather than what he sees as ideological purity from either the Greens or AfD."
+  }
+]

@@ -1,0 +1,48 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[
+  a4paper,
+  top=18mm,
+  bottom=18mm,
+  left=25mm,
+  right=25mm
+]{geometry}
+\usepackage{hyperref}
+\usepackage{parskip}
+\usepackage{microtype}
+
+\hypersetup{colorlinks=true, urlcolor=black, linkcolor=black}
+
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.75em}
+
+\begin{document}
+\pagestyle{empty}
+
+\begin{flushright}
+  \textbf{Kuon Ito} \quad Konstanz, May 2026
+\end{flushright}
+
+\vspace{0.5em}
+
+% --- Salutation ---
+Dear GESIS Hiring Committee,
+
+% --- Body ---
+How accurately can a large language model simulate the survey responses of a retired farmer from rural Bavaria compared to a university student in Berlin? This question sits at the intersection of AI agent design and computational social science, and it is the question that motivated me to build a multi-agent survey simulation system --- a project I will submit alongside this application. I am writing to apply for the Doctoral Researcher position in Computational Social Science with a focus on AI agents at GESIS, where I believe this research direction can be developed with the rigor and infrastructure it requires.
+
+The position's focus on designing AI agents to simulate and reason about human behavior aligns precisely with the system I have built. My Survey Simulation Agent consists of four coordinated LLM agents: a \textit{PersonaAgent} that generates demographically diverse synthetic respondents using structured output constraints, a \textit{RespondentAgent} that employs adaptive reasoning to simulate how each persona would answer survey questions, an \textit{AnalysisAgent} that produces both statistical and qualitative analysis of response patterns, and an \textit{Orchestrator} that coordinates the full pipeline through an explicit tool-use loop. The system is designed with open-science principles in mind: all persona generation is seed-based and deterministic, and outputs are exported as structured JSON for reproducibility. The project is publicly available on GitHub and can be run with a single command. While I am fully aware that synthetic responses are not a substitute for real survey data, the more precise and interesting question --- which I would like to pursue at GESIS --- is \textit{where and why} the simulation diverges from actual population responses, and what those divergences reveal about both LLM behavior and public opinion formation.
+
+My background positions me to contribute to this research from multiple directions. As a research assistant to Prof.\ Dr.\ Susumu Shikano at the University of Konstanz, I designed and implemented survey experiments in oTree, collected political and electoral data through Python-based web scraping, and analyzed the effects of ballot design on voting behavior using logistic regression. This experience gave me a grounded understanding of survey methodology from the data-collection side --- the same methodology that AI agents now attempt to simulate. In parallel, my graduate coursework provided a strong quantitative foundation: I received a 1.0 in Deep Learning for Social Sciences and a 2.0 in Social Media Data Analysis, where I worked with behavioral data from X, YouTube, and Reddit, applying network analysis, sentiment analysis, and transformer-based text classification. In my current role as a data scientist, I develop NLP systems that process noisy online text at scale --- practical experience that I bring directly to questions of digital behavioral data.
+
+The doctoral research I want to pursue builds on this foundation. I am particularly interested in the systematic evaluation of LLM-based synthetic respondents: under what conditions do simulated responses reflect known demographic and political patterns in actual survey data, and where do they fail? This has both methodological implications --- informing when synthetic data can legitimately complement or pre-test real surveys --- and substantive ones, as the failure modes of LLM simulation may reveal assumptions encoded in model training about group attitudes and behavior. GESIS, with its infrastructure for large-scale social science data and its research community at the intersection of CSS and AI, is the environment where this kind of work can be pursued at the necessary scale and with the appropriate methodological standards.
+
+I would welcome the opportunity to discuss how my technical background and research interests align with the goals of your group.
+
+% --- Closing ---
+\vspace{1em}
+Sincerely,
+
+\vspace{2em}
+\textbf{Kuon Ito}
+
+\end{document}
